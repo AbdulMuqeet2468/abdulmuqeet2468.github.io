@@ -113,3 +113,42 @@
 [data-bs-theme="dark"] #profile {
   box-shadow: 0 6px 18px rgba(0, 0, 0, 0.6);
 }
+
+/* ===== Horizontal photo gallery ===== */
+.gallery-scroll {
+  display: flex;
+  gap: 14px;
+  overflow-x: auto;
+  padding: 4px 2px 14px;
+  scroll-snap-type: x proximity;
+  -webkit-overflow-scrolling: touch;
+}
+
+.gallery-item {
+  flex: 0 0 auto;
+  margin: 0;
+  scroll-snap-align: start;
+}
+
+.gallery-item img {
+  display: block;
+  height: 220px;
+  width: auto;
+  max-width: none;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.gallery-item figcaption {
+  margin-top: 6px;
+  font-size: 0.85em;
+  color: #8a8a8a;
+}
+
+[data-bs-theme="dark"] .gallery-item img {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.55);
+}
+
+@media (max-width: 576px) {
+  .gallery-item img { height: 170px; }
+}
